@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mova Astrology — Home</title>
+  <meta name="description" content="When you've tried everything but still feel stuck — let the stars show what's hidden. Astrology readings for business, career, health, money & family." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind Play CDN (quick preview only) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cosmic: '#0b2140',
+            accent: '#d4b563',
+            mist: '#f7f5f0'
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* small utility to softly center hero image area */
+    .hero-portrait { max-width: 420px; }
+  </style>
+</head>
+<body class="bg-white text-slate-800 font-sans antialiased">
+
+  <!-- HERO -->
+  <header class="bg-[linear-gradient(180deg,#081730,#0b2140)] text-white">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 py-16 lg:py-28 grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+      <!-- Left copy -->
+      <div class="order-2 lg:order-1">
+        <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl leading-tight tracking-tight mb-6">
+          When You’ve Tried Everything but Still Feel Stuck — <br class="hidden sm:inline"/>Let the Stars Show What’s Hidden
+        </h1>
+
+        <p class="max-w-xl text-slate-200 mb-6">
+          Expert astrological guidance for business, career, health, money & family. Personalized readings and timing insights to help you find clarity and direction.
+        </p>
+
+        <div class="flex flex-wrap gap-4">
+          <a href="/booking" class="inline-block bg-accent text-cosmic px-5 py-3 rounded-md font-semibold shadow-sm hover:opacity-95">Book Your Reading</a>
+          <a href="/mini-chart" class="inline-block border border-white/40 px-5 py-3 rounded-md text-white hover:bg-white/5">Get a Free Mini Chart</a>
+        </div>
+      </div>
+
+      <!-- Right portrait -->
+      <div class="order-1 lg:order-2 flex justify-center lg:justify-end">
+        <div class="hero-portrait rounded-xl overflow-hidden bg-white/5 border border-white/10 p-3">
+          <!-- Replace image src with your hero image path -->
+          <img src="/path/to/hero-image.jpg" alt="Portrait of astrologer" class="w-full h-auto object-cover rounded-lg shadow-2xl"/>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- INTRO / BENEFITS -->
+  <section class="bg-mist">
+    <div class="max-w-5xl mx-auto px-6 py-12 text-center">
+      <h2 class="font-serif text-2xl sm:text-3xl mb-4">You’ve worked hard. You’ve done everything right.<br/>Yet something unseen keeps blocking your progress</h2>
+      <p class="text-slate-600 max-w-3xl mx-auto mb-10">
+        This is where astrology goes beyond prediction — it reveals timing, recurring patterns, and energy flow that logic alone can't explain.
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white rounded-lg p-6 shadow-sm">
+          <div class="mb-3 text-2xl">💼</div>
+          <h3 class="font-semibold mb-2">Business & Career</h3>
+          <p class="text-sm text-slate-600">Align your growth with precise timing and opportunity windows.</p>
+        </div>
+
+        <div class="bg-white rounded-lg p-6 shadow-sm">
+          <div class="mb-3 text-2xl">💗</div>
+          <h3 class="font-semibold mb-2">Health & Energy</h3>
+          <p class="text-sm text-slate-600">Identify stress periods, recharge cycles and energy patterns.</p>
+        </div>
+
+        <div class="bg-white rounded-lg p-6 shadow-sm">
+          <div class="mb-3 text-2xl">💲</div>
+          <h3 class="font-semibold mb-2">Money & Finances</h3>
+          <p class="text-sm text-slate-600">Understand earning patterns and timing for financial moves.</p>
+        </div>
+
+        <div class="bg-white rounded-lg p-6 shadow-sm">
+          <div class="mb-3 text-2xl">👪</div>
+          <h3 class="font-semibold mb-2">Family & Relationships</h3>
+          <p class="text-sm text-slate-600">Heal dynamics and bring harmony through understanding cycles.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES / PACKAGES -->
+  <section class="bg-[linear-gradient(180deg,#0b2140,#081730)] text-white">
+    <div class="max-w-6xl mx-auto px-6 py-14">
+      <h2 class="font-serif text-3xl lg:text-4xl mb-8">Discover the Reading That Fits Where You Are in Life</h2>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        <!-- Card -->
+        <div class="bg-white/95 text-cosmic rounded-lg p-6 shadow-lg">
+          <h3 class="font-serif text-xl mb-1">Mini Insight Session</h3>
+          <p class="text-sm text-slate-700 mb-4">30 min • Identify 1–2 key life blocks</p>
+          <p class="text-slate-600 text-sm">A quick, focused session to uncover immediate blockages and next steps.</p>
+        </div>
+
+        <div class="bg-white/95 text-cosmic rounded-lg p-6 shadow-lg">
+          <h3 class="font-serif text-xl mb-1">Full Breakthrough Reading</h3>
+          <p class="text-sm text-slate-700 mb-4">90 min • Deep dive + 3–6 month roadmap</p>
+          <p class="text-slate-600 text-sm">A comprehensive session covering natal chart, transits and strategy.</p>
+        </div>
+
+        <div class="bg-white/95 text-cosmic rounded-lg p-6 shadow-lg">
+          <h3 class="font-serif text-xl mb-1">Transformation Program</h3>
+          <p class="text-sm text-slate-700 mb-4">3 months • Continuous coaching + chart tracking</p>
+          <p class="text-slate-600 text-sm">An ongoing program to support lasting changes and follow-through.</p>
+        </div>
+
+        <div class="bg-white/95 text-cosmic rounded-lg p-6 shadow-lg">
+          <h3 class="font-serif text-xl mb-1">Workshops / Webinars</h3>
+          <p class="text-sm text-slate-700 mb-4">1 hour live • Learn astrology for personal empowerment</p>
+          <p class="text-slate-600 text-sm">Group learning, Q&A and practical techniques for personal growth.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FOOTER -->
+  <footer class="bg-white">
+    <div class="max-w-6xl mx-auto px-6 py-10 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div>
+        <h4 class="font-serif text-xl mb-1">Ready for a breakthrough?</h4>
+        <p class="text-slate-600">Book a session or request a free mini chart to get started.</p>
+      </div>
+
+      <div class="flex gap-3">
+        <a href="/booking" class="bg-accent text-cosmic px-5 py-3 rounded-md font-semibold">Book Your Reading</a>
+        <a href="/mini-chart" class="border border-slate-300 px-5 py-3 rounded-md text-slate-700">Get a Free Mini Chart</a>
+      </div>
+    </div>
+
+    <div class="border-t border-slate-100">
+      <div class="max-w-6xl mx-auto px-6 py-6 text-sm text-slate-500 text-center">© <span id="year"></span> Mova Astrology — All rights reserved.</div>
+    </div>
+  </footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
